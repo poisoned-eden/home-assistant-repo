@@ -1,6 +1,6 @@
 name: "Tome for Home Assistant"
 description: "A self-hosted ebook library server that knows how you read -- not just what you own.  As a Home Assistant App."
-version: "3.0.0"
+version: "3.1.0"
 slug: "tome_for_ha"
 init: false
 arch:
