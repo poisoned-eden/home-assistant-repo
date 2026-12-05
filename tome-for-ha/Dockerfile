@@ -1,4 +1,4 @@
-FROM ghcr.io/bndct-devops/tome:3.0.0
+FROM ghcr.io/bndct-devops/tome:3.1.0
 
 USER root
 
